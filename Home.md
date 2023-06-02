@@ -1,0 +1,3 @@
+Nong PlaThong is LINE chatbot that has one and only main goal which is to help lifting users’ group work collaboration experience by assisting them throughout the whole process of communication between members of the team. The major issues that most users struggle with when working in a group are being hesitant of enquiring others when they have to ask for the work, missing the deadline of the work and the scheduled meeting within the group, etc. Therefore, Nong PlaThong is here to help them solve these problems. 
+Website: [Nong Plathong Prototype](https://www.figma.com/proto/myPjalgUa8EyW5PqKd4Yaj/Nong-PlaThong-Prototype?page-id=0%3A1&node-id=11-816&viewport=400%2C-366%2C0.53&scaling=scale-down&starting-point-node-id=11%3A816)
+
